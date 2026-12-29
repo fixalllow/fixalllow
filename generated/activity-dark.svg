@@ -55,9 +55,9 @@
 <text x="512" y="356" text-anchor="end" font-size="10" class="muted">Now</text>
 <text x="560" y="180" class="label" font-size="10">LANGUAGES</text>
 <clipPath id="bar"><rect x="560" y="198" width="268" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">
-<rect x="560.0" y="198" width="245.9" height="8" fill="#00ADD8"/>
-<rect x="805.4" y="198" width="9.0" height="8" fill="#41b883"/>
-<rect x="814.0" y="198" width="4.8" height="8" fill="#3178c6"/>
+<rect x="560.0" y="198" width="245.8" height="8" fill="#00ADD8"/>
+<rect x="805.3" y="198" width="9.1" height="8" fill="#41b883"/>
+<rect x="813.9" y="198" width="4.8" height="8" fill="#3178c6"/>
 <rect x="818.2" y="198" width="3.9" height="8" fill="#e34c26"/>
 <rect x="821.6" y="198" width="2.8" height="8" fill="#f1e05a"/>
 <rect x="823.9" y="198" width="1.9" height="8" fill="#336790"/>
@@ -66,7 +66,7 @@
 <g class="in" style="animation-delay:0.30s">
   <circle cx="565" cy="226" r="4.5" fill="#00ADD8"/>
   <text x="578" y="230" font-size="12.5" class="fg">Go</text>
-  <text x="828" y="230" text-anchor="end" font-size="12" class="muted mono">91.6%</text>
+  <text x="828" y="230" text-anchor="end" font-size="12" class="muted mono">91.5%</text>
 </g>
 <g class="in" style="animation-delay:0.38s">
   <circle cx="565" cy="245" r="4.5" fill="#41b883"/>
